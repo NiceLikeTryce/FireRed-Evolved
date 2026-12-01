@@ -17,6 +17,6 @@ Catch all 251 Gen I and II Pokémon on one save. Beat the Champion to challenge 
 
 Already playing? [Transfer your save between GBA and 3DS](https://niceliketryce.github.io/FireRed-Evolved/save.html).
 
-![The player facing Celebi in the forest on Faraway Island](images/celebi-faraway-island.png)
+![The player on the left and Celebi on the right face each other on Faraway Island](images/celebi-faraway-island.png)
 
 [All features](FEATURES.txt) · [Controls](https://niceliketryce.github.io/FireRed-Evolved/guide.html) · [Offline patches](https://github.com/NiceLikeTryce/FireRed-Evolved/releases/latest) · [3DS edition](https://github.com/NiceLikeTryce/FireRed-Evolv3D)
