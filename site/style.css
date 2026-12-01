@@ -24,3 +24,7 @@ select{display:block;width:100%;padding:12px;background:var(--input);color:var(-
 .install-card{padding:1.5rem;margin:1.5rem 0;border:1px solid var(--border,#76392d);border-radius:18px;background:var(--surface,#241414)}
 .install-qr{display:block;width:280px;max-width:85%;height:auto;background:white;padding:12px;image-rendering:pixelated}
 .install-qr[hidden]{display:none}.install-link{display:inline-block;padding:.7rem 1rem;border-radius:10px;background:#922c20;color:#fff3e6;text-decoration:none}
+
+.highlights{padding-left:1.2rem;line-height:1.55}.highlights li+li{margin-top:.25rem}
+.game-picture{display:block;max-width:100%;height:auto}
+details{margin:1rem 0}summary{cursor:pointer}footer{line-height:1.7}

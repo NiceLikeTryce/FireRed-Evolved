@@ -31,6 +31,11 @@ export async function prepareOffline(progress=()=>{}){
       files.push({url:'/FireRed-Evolved/assets/'+source.patch,sha256:source.patch_sha256});
     }
     for(const [part,descriptor]of Object.entries(native.parts))files.push({url:'/FireRed-Evolv3D/assets/'+part,sha256:descriptor.sha256,size:descriptor.size});
+    if(native.emerald_input){
+      const part=native.emerald_input;
+      if(part.file!=='runtime-emerald-remainder.gz'||!Number.isSafeInteger(part.size)||part.size<1||part.size>192*1024*1024||!/^[a-f0-9]{64}$/.test(part.sha256))throw Error('Invalid Emerald download.');
+      files.push({url:'/FireRed-Evolv3D/assets/'+part.file,sha256:part.sha256,size:part.size});
+    }
     if(native.downloads){
       const extras=[['launcher','FireRed-Evolv3D-Launcher.cia',4*1024*1024],['launcher_qr','FireRed-Evolv3D-Launcher-QR.png',128*1024],['wireless','FireRed-Evolv3D-Wireless.zip',64*1024*1024]];
       for(const [key,name,limit]of extras){

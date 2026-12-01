@@ -38,7 +38,7 @@
     },
     {
       "path": "guide.html",
-      "sha256": "7a10d8fe665fa3de5ffcf01d4dd2857f12c6ed0f4714504808f886b10aaebede",
+      "sha256": "7057988a8faa432e4237a46a71c7b3f4973e0ec383243d8fabb626cb319aef9d",
       "textLF": true
     },
     {
@@ -48,12 +48,12 @@
     },
     {
       "path": "hub.mjs",
-      "sha256": "bc1ba0b81fa820a6e0aebf229b5d00ff5d696d165a7e245a531d0ba012d5dab4",
+      "sha256": "89b404263c7fee1e0ea0b58fcf32eb90bf4d24d457d9f637284769a276fbf728",
       "textLF": true
     },
     {
       "path": "index.html",
-      "sha256": "0f2ea8c52b07f3a92793351d0fd509473df049debed75834ef429b2bd4ee50bf",
+      "sha256": "0d5f28fd8f59a6e7226355ae2b8b751921b9d19aff4c4af8a511072ae63181cd",
       "textLF": true
     },
     {
@@ -78,7 +78,7 @@
     },
     {
       "path": "offline.mjs",
-      "sha256": "f21418b61eab753d657f5581b2a43d71b1d53d3f943a24787aba5bfaee2f3894",
+      "sha256": "b6aa30c1b152a24739957da562f643ac8216458814daaf58837687faef1dd5fa",
       "textLF": true
     },
     {
@@ -108,7 +108,7 @@
     },
     {
       "path": "style.css",
-      "sha256": "8e6580888e2880713bcaef15f59ce16cd6a361cf18fcd9a22c5ce7041ef72f72",
+      "sha256": "051053dfcdaa8c619b145da8c7c178a51ca8af407af3aca06a90c8e366e9c61e",
       "textLF": true
     },
     {
