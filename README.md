@@ -4,6 +4,7 @@ Catch all 251 Gen I and II Pokémon on one save. Beat the Champion to challenge 
 
 - **Event Pokémon** — Find Mew under the truck, Celebi on Faraway Island, and Ho-Oh and Lugia at Navel Rock.
 - **Gen II and III features** — Grow berries, enter Contests, explore by day or night, and shake trees for encounters.
+- **OAK's CHALLENGE** — Face off against Professor OAK after defeating the enhanced Elite4 in the postgame.
 - **Secret Bases** — Decorate your hideout, visit friends and battle.
 - **Walking Pokémon** — Take a partner through Kanto.
 - **Gym and League rewards** — Earn bonus items, TMs and postgame unlocks.
